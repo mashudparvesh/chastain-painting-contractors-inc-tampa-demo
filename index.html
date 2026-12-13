@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chastain Painting Contractors, Inc. | Tampa Coastal Craftsman & Precision</title>
+    
+    <!-- Google Fonts: Poppins & Lato -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        customBg: '#ffffff',
+                        customText: '#212121',
+                        customCard: '#f2f2f2',
+                        customAccent: '#0048fe',
+                    },
+                    fontFamily: {
+                        sans: ['Lato', 'sans-serif'],
+                        heading: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- AOS Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'Lato', sans-serif;
+            background-color: #ffffff;
+            color: #212121;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-white text-[#212121] antialiased selection:bg-[#0048fe] selection:text-white">
+
+    <!-- Top Utility Bar & Sticky Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-200 transition-all duration-300">
+        <!-- Utility Header -->
+        <div class="hidden md:block bg-[#212121] text-white text-xs py-2 px-6">
+            <div class="max-w-7xl mx-auto flex justify-between items-center">
+                <div class="flex items-center space-x-6">
+                    <span><i class="fa-solid fa-location-dot text-[#0048fe] mr-2"></i><span data-field="address">10024 Nixon Rd, Tampa, FL, United States</span></span>
+                    <span><i class="fa-solid fa-clock text-[#0048fe] mr-2"></i>Mon - Sat: 7:00 AM - 6:00 PM</span>
+                </div>
+                <div class="flex items-center space-x-6">
+                    <a href="tel:8139618995" class="hover:text-[#0048fe] transition-colors"><i class="fa-solid fa-phone text-[#0048fe] mr-2"></i><span data-field="phone">(813) 961-8995</span></a>
+                    <div class="flex space-x-3 text-sm">
+                        <a href="#" class="hover:text-[#0048fe] transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="hover:text-[#0048fe] transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="hover:text-[#0048fe] transition-colors"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" class="hover:text-[#0048fe] transition-colors"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Navigation -->
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="#" class="flex items-center space-x-3">
+                <div class="w-10 h-10 rounded-lg bg-[#0048fe] flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-[#0048fe]/30">C</div>
+                <div>
+                    <span class="text-xl font-bold tracking-tight font-heading block leading-none" data-field="business_name">Chastain Painting Contractors, Inc.</span>
+                    <span class="text-xs text-gray-500 font-medium" data-field="tagline">Transforming Tampa spaces with flawless finishes.</span>
+                </div>
+            </a>
+
+            <div class="hidden lg:flex items-center space-x-8 font-medium text-sm">
+                <a href="#services" class="hover:text-[#0048fe] transition-colors">Services</a>
+                <a href="#estimator" class="hover:text-[#0048fe] transition-colors">Cost Calculator</a>
+                <a href="#about" class="hover:text-[#0048fe] transition-colors">About Us</a>
+                <a href="#portfolio" class="hover:text-[#0048fe] transition-colors">Portfolio</a>
+                <a href="#prep-guide" class="hover:text-[#0048fe] transition-colors">Prep Guide</a>
+                <a href="#reviews" class="hover:text-[#0048fe] transition-colors">Reviews</a>
+                <a href="#blog" class="hover:text-[#0048fe] transition-colors">Blog</a>
+                <a href="#contact" class="hover:text-[#0048fe] transition-colors">Contact</a>
+                <a href="admin.html" class="hover:text-[#0048fe] transition-colors font-semibold text-[#0048fe]">Admin</a>
+            </div>
+
+            <div class="flex items-center space-x-4">
+                <a href="#contact" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-[#0048fe] text-white font-medium text-sm shadow-lg shadow-[#0048fe]/25 hover:bg-[#003ad0] transition-all transform hover:-translate-y-0.5">
+                    Free Estimate
+                </a>
+                <button id="mobile-menu-btn" class="lg:hidden text-2xl text-[#212121] focus:outline-none">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-gray-200 px-6 py-6 space-y-4 shadow-xl">
+            <a href="#services" class="block font-medium text-lg hover:text-[#0048fe]">Services</a>
+            <a href="#estimator" class="block font-medium text-lg hover:text-[#0048fe]">Cost Calculator</a>
+            <a href="#about" class="block font-medium text-lg hover:text-[#0048fe]">About Us</a>
+            <a href="#portfolio" class="block font-medium text-lg hover:text-[#0048fe]">Portfolio</a>
+            <a href="#prep-guide" class="block font-medium text-lg hover:text-[#0048fe]">Prep Guide</a>
+            <a href="#reviews" class="block font-medium text-lg hover:text-[#0048fe]">Reviews</a>
+            <a href="#blog" class="block font-medium text-lg hover:text-[#0048fe]">Blog</a>
+            <a href="#contact" class="block font-medium text-lg hover:text-[#0048fe]">Contact</a>
+            <a href="admin.html" class="block font-medium text-lg text-[#0048fe]">Admin Dashboard</a>
+            <div class="pt-4 border-t border-gray-100 flex flex-col space-y-3">
+                <a href="tel:8139618995" class="text-sm font-semibold text-[#0048fe]"><i class="fa-solid fa-phone mr-2"></i>(813) 961-8995</a>
+                <a href="#contact" class="w-full text-center py-3 rounded-xl bg-[#0048fe] text-white font-medium text-sm">Free Estimate</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Immersive Full-Width Hero with Integrated Zip-Code Quote Checker -->
+    <section class="relative min-h-[90vh] flex items-center pt-32 pb-20 overflow-hidden bg-[#f2f2f2]">
+        <div class="absolute inset-0 z-0">
+            <img id="hero-img" src="https://pixabay.com/get/g35d92cfe888a1f606800abb8b952c3b7132c967f738b38acdf001de4d0961742e295f97269016ad094d016395e2d7409d76c1e27ac4acaea93933f7e625e8d8c_1280.jpg" alt="Hero Background" class="w-full h-full object-cover object-center opacity-25">
+            <div class="absolute inset-0 bg-gradient-to-r from-white via-white/80 to-transparent"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 relative z-10 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7 space-y-8" data-aos="fade-right" data-aos-duration="1000">
+                <div class="inline-flex items-center space-x-2 bg-[#0048fe]/10 text-[#0048fe] px-4 py-2 rounded-full text-xs font-semibold tracking-wider uppercase">
+                    <i class="fa-solid fa-shield-halved"></i> Tampa's #1 Rated Painting Contractor
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold font-heading text-[#212121] leading-tight" data-field="hero_headline">
+                    Professional Painting Services for Tampa Homeowners
+                </h1>
+                <p class="text-lg text-gray-700 max-w-2xl leading-relaxed" data-field="hero_subtext">
+                    Experience top-rated craftsmanship and premium materials designed to protect and beautify your property. Book your residential painting service online today with complete peace of mind.
+                </p>
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#estimator" class="px-8 py-4 rounded-xl bg-[#0048fe] text-white font-semibold text-center shadow-xl shadow-[#0048fe]/30 hover:bg-[#003ad0] transition-all transform hover:-translate-y-0.5">
+                        Calculate Project Cost
+                    </a>
+                    <a href="#contact" class="px-8 py-4 rounded-xl bg-white border border-gray-300 text-[#212121] font-semibold text-center hover:bg-gray-50 transition-all">
+                        Schedule Consultation
+                    </a>
+                </div>
+                
+                <!-- Trust indicators -->
+                <div class="pt-6 border-t border-gray-300 grid grid-cols-3 gap-6" id="stats-row">
+                    <!-- Populated via app.js -->
+                </div>
+            </div>
+
+            <!-- Integrated Zip-Code Quote Checker Box -->
+            <div class="lg:col-span-5" data-aos="fade-left" data-aos-duration="1000">
+                <div class="bg-white p-8 rounded-3xl shadow-2xl border border-gray-100 relative">
+                    <div class="absolute -top-4 -right-4 bg-[#0048fe] text-white text-xs font-bold px-4 py-1.5 rounded-full uppercase tracking-wider shadow-md">
+                        Instant Check
+                    </div>
+                    <h3 class="text-2xl font-bold font-heading text-[#212121] mb-2">Check Availability in Tampa</h3>
+                    <p class="text-gray-600 text-sm mb-6">Enter your zip code to verify our crew availability and get priority scheduling.</p>
+                    
+                    <form id="zip-checker-form" class="space-y-4" onsubmit="event.preventDefault(); alert('Great news! Our Tampa crews service your zip code. Proceeding to estimate...'); window.location.href='#estimator';">
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-700 uppercase tracking-wider mb-2">Your Tampa Zip Code</label>
+                            <div class="relative">
+                                <span class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-gray-400">
+                                    <i class="fa-solid fa-location-crosshairs"></i>
+                                </span>
+                                <input type="text" placeholder="e.g. 33602, 33606, 33609" required class="w-full pl-11 pr-4 py-3.5 rounded-xl bg-[#f2f2f2] border border-transparent focus:border-[#0048fe] focus:bg-white focus:outline-none transition-all text-sm font-medium">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-700 uppercase tracking-wider mb-2">Service Needed</label>
+                            <select class="w-full px-4 py-3.5 rounded-xl bg-[#f2f2f2] border border-transparent focus:border-[#0048fe] focus:bg-white focus:outline-none transition-all text-sm font-medium">
+                                <option>Interior Room Painting</option>
+                                <option>Exterior House Painting</option>
+                                <option>Cabinet Refinishing</option>
+                                <option>Color Consultation</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="w-full py-4 rounded-xl bg-[#212121] text-white font-semibold text-sm hover:bg-[#0048fe] transition-colors shadow-lg">
+                            Check Crew Availability
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Asymmetrical Grid Sections for Services -->
+    <section id="services" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                <span class="text-[#0048fe] text-xs font-bold tracking-widest uppercase mb-3 block">Expert Craftsmanship</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold font-heading text-[#212121] mb-4">Our Professional Painting Services</h2>
+                <p class="text-gray-600 text-base">From detailed interior transformations to robust exterior coatings and high-end cabinet refinishing, we bring perfection to every square foot.</p>
+            </div>
+
+            <!-- Service Filters -->
+            <div id="service-filters" class="flex flex-wrap justify-center gap-3 mb-12" data-aos="fade-up">
+                <!-- Dynamically populated via app.js -->
+            </div>
+
+            <!-- Services Grid -->
+            <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8" data-aos="fade-up" data-aos-delay="200">
+                <!-- Dynamically populated via app.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Paint Cost Calculator Widget -->
+    <section id="estimator" class="py-24 bg-[#f2f2f2]">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="bg-white rounded-3xl p-8 sm:p-12 shadow-2xl border border-gray-100" data-aos="zoom-in">
+                <div class="text-center max-w-2xl mx-auto mb-12">
+                    <span class="text-[#0048fe] text-xs font-bold tracking-widest uppercase mb-2 block">Instant Pricing</span>
+                    <h2 class="text-3xl font-extrabold font-heading text-[#212121]" data-field="estimator_title">Tampa Painting Project Cost Calculator</h2>
+                    <p class="text-gray-600 text-sm mt-2">Customize your project parameters below to generate an instant estimate tailored to your home.</p>
+                </div>
+
+                <div class="space-y-8">
+                    <div>
+                        <div class="flex justify-between items-center mb-3">
+                            <label class="font-semibold text-[#212121] text-sm uppercase tracking-wider" data-field="estimator_unit_label">Project Scope / Units (1–10)</label>
+                            <span id="est-scope-val" class="font-bold text-lg text-[#0048fe] bg-[#0048fe]/10 px-4 py-1 rounded-full">3</span>
+                        </div>
+                        <input id="est-scope" type="range" min="1" max="10" value="3" class="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-[#0048fe]">
+                    </div>
+
+                    <div class="border-t border-gray-200 pt-6">
+                        <label class="block font-semibold text-[#212121] text-sm uppercase tracking-wider mb-4">Select Add-ons & Upgrades</label>
+                        <div id="est-addons" class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <!-- Dynamically populated via app.js -->
+                        </div>
+                    </div>
+
+                    <div class="border-t border-gray-200 pt-8 flex flex-col sm:flex-row items-center justify-between bg-[#f2f2f2] p-6 rounded-2xl">
+                        <div class="mb-4 sm:mb-0 text-center sm:text-left">
+                            <span class="text-xs uppercase tracking-wider text-gray-500 font-bold block">Estimated Investment</span>
+                            <span id="est-total" class="text-3xl sm:text-4xl font-extrabold text-[#212121]">$690</span>
+                        </div>
+                        <button id="lock-est-btn" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-[#0048fe] text-white font-semibold text-sm shadow-xl shadow-[#0048fe]/30 hover:bg-[#003ad0] transition-all transform hover:-translate-y-0.5">
+                            Lock In This Estimate
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before / After Slider Showcase & Surface Preparation Guide -->
+    <section id="prep-guide" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <!-- Before / After Slider Container -->
+                <div data-aos="fade-right">
+                    <span class="text-[#0048fe] text-xs font-bold tracking-widest uppercase mb-3 block">Visual Proof</span>
+                    <h2 class="text-3xl font-extrabold font-heading text-[#212121] mb-6">See the Transformation</h2>
+                    <p class="text-gray-600 mb-8">Drag the interactive slider below to reveal the stunning difference our professional preparation and flawless coating applications make on Tampa properties.</p>
+                    
+                    <!-- Interactive Before/After Component -->
+                    <div class="relative w-full h-[400px] rounded-3xl overflow-hidden shadow-2xl select-none group">
+                        <!-- After Image (Bottom) -->
+                        <img src="https://pixabay.com/get/g757e9e1c7cb08bd414e5e97a42bbecaa191e9a622e919d2f149c81d4f79ed7973bb1520b4f1f00e51b2695403f941feb42fb73a3863a365f14a277bc784612cf_1280.jpg" alt="After Painting" class="absolute inset-0 w-full h-full object-cover">
+                        <span class="absolute bottom-4 right-4 bg-black/70 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider z-10">After</span>
+
+                        <!-- Before Image (Top, Clipped) -->
+                        <div id="ba-before-wrapper" class="absolute inset-y-0 left-0 w-1/2 overflow-hidden border-r-2 border-[#0048fe]">
+                            <img src="https://pixabay.com/get/g35d92cfe888a1f606800abb8b952c3b7132c967f738b38acdf001de4d0961742e295f97269016ad094d016395e2d7409d76c1e27ac4acaea93933f7e625e8d8c_1280.jpg" alt="Before Painting" class="absolute inset-0 w-[200%] h-full max-w-none object-cover">
+                            <span class="absolute bottom-4 left-4 bg-black/70 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider z-10">Before</span>
+                        </div>
+
+                        <!-- Slider Range Input overlay -->
+                        <input id="ba-slider" type="range" min="0" max="100" value="50" class="absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-20">
+                    </div>
+                </div>
+
+                <!-- Surface Preparation Guide -->
+                <div data-aos="fade-left">
+                    <span class="text-[#0048fe] text-xs font-bold tracking-widest uppercase mb-3 block">Our Methodology</span>
+                    <h2 class="text-3xl font-extrabold font-heading text-[#212121] mb-6">The Chastain 4-Step Surface Prep Guide</h2>
+                    <p class="text-gray-600 mb-8">A superior paint job is 80% preparation. Here is how we ensure lifelong durability against Florida's harsh sun and humidity.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 rounded-2xl bg-[#0048fe] text-white flex items-center justify-center font-bold text-lg flex-shrink-0 shadow-lg shadow-[#0048fe]/25">1</div>
+                            <div>
+                                <h3 class="font-bold text-lg text-[#212121] mb-1">Power Washing & Cleansing</h3>
+                                <p class="text-gray-600 text-sm">We thoroughly pressure wash exterior surfaces or wipe down interior walls to eliminate dirt, salt spray, and mildew.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 rounded-2xl bg-[#0048fe] text-white flex items-center justify-center font-bold text-lg flex-shrink-0 shadow-lg shadow-[#0048fe]/25">2</div>
+                            <div>
+                                <h3 class="font-bold text-lg text-[#212121] mb-1">Scraping & Sanding</h3>
+                                <p class="text-gray-600 text-sm">All loose, peeling paint is meticulously scraped away, and surfaces are sanded smooth to create an optimal bonding anchor.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 rounded-2xl bg-[#0048fe] text-white flex items-center justify-center font-bold text-lg flex-shrink-0 shadow-lg shadow-[#0048fe]/25">3</div>
+                            <div>
+                                <h3 class="font-bold text-lg text-[#212121] mb-1">Priming & Sealing</h3>
+                                <p class="text-gray-600 text-sm">We apply specialized bonding and mildew-resistant primers to raw wood, drywall patches, and repaired exterior zones.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 rounded-2xl bg-[#0048fe] text-white flex items-center justify-center font-bold text-lg flex-shrink-0 shadow-lg shadow-[#0048fe]/25">4</div>
+                            <div>
+                                <h3 class="font-bold text-lg text-[#212121] mb-1">Precision Coating Application</h3>
+                                <p class="text-gray-600 text-sm">Using professional sprayers, rollers, and brushes, we apply premium low-VOC paints for an immaculate, durable finish.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section with Video Showcase -->
+    <section id="about" class="py-24 bg-[#f2f2f2]">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-6 space-y-6" data-aos="fade-right">
+                    <span class="text-[#0048fe] text-xs font-bold tracking-widest uppercase block">Trusted Excellence</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold font-heading text-[#212121]" data-field="about_headline">Why Tampa Clients Choose Chastain Painting Contractors, Inc.</h2>
+                    <p class="text-gray-700 leading-relaxed" data-field="about_text">
+                        With a steadfast commitment to exceptional quality and customer satisfaction, Chastain Painting Contractors, Inc. has become a trusted name throughout the Tampa area. Our experienced team delivers meticulous attention to detail on every residential and commercial project we undertake. We pride ourselves on transparent communication, reliable timelines, and stunning results that exceed expectations.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-6 pt-4">
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                            <span class="text-3xl font-extrabold text-[#0048fe] block mb-1">100%</span>
+                            <span class="text-xs font-bold text-gray-700 uppercase tracking-wider">Satisfaction Guaranteed</span>
+                        </div>
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                            <span class="text-3xl font-extrabold text-[#0048fe] block mb-1">A+</span>
+                            <span class="text-xs font-bold text-gray-700 uppercase tracking-wider">Licensed & Insured</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-6 space-y-6" data-aos="fade-left">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl">
+                        <!-- Real HTML5 Video Showcase -->
+                        <video controls muted loop playsinline class="w-full rounded-2xl" id="about-img">
+                            <source src="https://cdn.pixabay.com/video/2021/08/16/85340-590746448_medium.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section with Lightbox Gallery -->
+    <section id="portfolio" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                <span class="text-[#0048fe] text-xs font-bold tracking-widest uppercase mb-3 block">Our Recent Work</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold font-heading text-[#212121] mb-4">Tampa Project Gallery</h2>
+                <p class="text-gray-600 text-base">Explore our signature residential transformations and commercial painting projects across Tampa and surrounding neighborhoods.</p>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div id="portfolio-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8" data-aos="fade-up" data-aos-delay="200">
+                <!-- Dynamically populated via app.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials / Reviews Section -->
+    <section id="reviews" class="py-24 bg-[#f2f2f2]">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                <span class="text-[#0048fe] text-xs font-bold tracking-widest uppercase mb-3 block">Client Feedback</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold font-heading text-[#212121] mb-4">Trusted by Tampa Homeowners</h2>
+                <p class="text-gray-600 text-base">Read authentic reviews from satisfied customers who experienced our dedication to superior craftsmanship.</p>
+            </div>
+
+            <div id="testimonials-grid" class="grid grid-cols-1 md:grid-cols-3 gap-8" data-aos="fade-up" data-aos-delay="200">
+                <!-- Dynamically populated via app.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                <span class="text-[#0048fe] text-xs font-bold tracking-widest uppercase mb-3 block">Expert Advice</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold font-heading text-[#212121] mb-4">Painting Tips & Industry Insights</h2>
+                <p class="text-gray-600 text-base">Stay informed with expert advice on paint maintenance, color trends, and home improvement tips tailored for Florida homes.</p>
+            </div>
+
+            <div id="blog-grid" class="grid grid-cols-1 md:grid-cols-3 gap-8" data-aos="fade-up" data-aos-delay="200">
+                <!-- Dynamically populated via app.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Careers Section -->
+    <section id="careers" class="py-24 bg-[#f2f2f2]">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                <span class="text-[#0048fe] text-xs font-bold tracking-widest uppercase mb-3 block">Join Our Team</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold font-heading text-[#212121] mb-4">Careers at Chastain Painting</h2>
+                <p class="text-gray-600 text-base">We are always looking for skilled professionals dedicated to exceptional craftsmanship and reliable customer service.</p>
+            </div>
+
+            <div id="careers-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+                <!-- Dynamically populated via app.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faqs" class="py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span class="text-[#0048fe] text-xs font-bold tracking-widest uppercase mb-3 block">Got Questions?</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold font-heading text-[#212121] mb-4">Frequently Asked Questions</h2>
+                <p class="text-gray-600 text-base">Everything you need to know about our painting services, estimates, and scheduling process.</p>
+            </div>
+
+            <div id="faq-list" class="space-y-4" data-aos="fade-up" data-aos-delay="200">
+                <!-- Dynamically populated via app.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Booking Form Section -->
+    <section id="contact" class="py-24 bg-[#f2f2f2]">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                <div class="lg:col-span-5 space-y-8" data-aos="fade-right">
+                    <div>
+                        <span class="text-[#0048fe] text-xs font-bold tracking-widest uppercase mb-3 block">Get in Touch</span>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold font-heading text-[#212121] mb-4">Schedule Your Free Painting Consultation</h2>
+                        <p class="text-gray-600 text-base">Ready to transform your home or business? Contact our Tampa team today for prompt scheduling and expert recommendations.</p>
+                    </div>
+
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 rounded-2xl bg-[#0048fe] text-white flex items-center justify-center text-lg flex-shrink-0 shadow-lg shadow-[#0048fe]/25">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs uppercase tracking-wider text-gray-500 font-bold block">Call Us Directly</span>
+                                <a href="tel:8139618995" class="text-lg font-bold text-[#212121] hover:text-[#0048fe] transition-colors" data-field="phone">(813) 961-8995</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 rounded-2xl bg-[#0048fe] text-white flex items-center justify-center text-lg flex-shrink-0 shadow-lg shadow-[#0048fe]/25">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs uppercase tracking-wider text-gray-500 font-bold block">Email Us</span>
+                                <a href="mailto:chaspaint@hotmail.com" class="text-lg font-bold text-[#212121] hover:text-[#0048fe] transition-colors" data-field="email">chaspaint@hotmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 rounded-2xl bg-[#0048fe] text-white flex items-center justify-center text-lg flex-shrink-0 shadow-lg shadow-[#0048fe]/25">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs uppercase tracking-wider text-gray-500 font-bold block">Office Address</span>
+                                <span class="text-lg font-bold text-[#212121]" data-field="address">10024 Nixon Rd, Tampa, FL, United States</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7" data-aos="fade-left">
+                    <div class="bg-white p-8 sm:p-12 rounded-3xl shadow-2xl border border-gray-100">
+                        <h3 class="text-2xl font-bold font-heading text-[#212121] mb-6">Request Your Free Estimate</h3>
+                        
+                        <form id="contact-form" class="space-y-6" onsubmit="event.preventDefault(); alert('Thank you! Your message has been sent successfully. We will be in touch shortly.');">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-xs font-semibold text-gray-700 uppercase tracking-wider mb-2">Your Full Name</label>
+                                    <input type="text" required placeholder="John Doe" class="w-full px-4 py-3.5 rounded-xl bg-[#f2f2f2] border border-transparent focus:border-[#0048fe] focus:bg-white focus:outline-none transition-all text-sm font-medium">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-gray-700 uppercase tracking-wider mb-2">Phone Number</label>
+                                    <input type="tel" required placeholder="(813) 000-0000" class="w-full px-4 py-3.5 rounded-xl bg-[#f2f2f2] border border-transparent focus:border-[#0048fe] focus:bg-white focus:outline-none transition-all text-sm font-medium">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-xs font-semibold text-gray-700 uppercase tracking-wider mb-2">Email Address</label>
+                                    <input type="email" required placeholder="john@example.com" class="w-full px-4 py-3.5 rounded-xl bg-[#f2f2f2] border border-transparent focus:border-[#0048fe] focus:bg-white focus:outline-none transition-all text-sm font-medium">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-gray-700 uppercase tracking-wider mb-2">Service Required</label>
+                                    <select class="w-full px-4 py-3.5 rounded-xl bg-[#f2f2f2] border border-transparent focus:border-[#0048fe] focus:bg-white focus:outline-none transition-all text-sm font-medium">
+                                        <option>Interior Room Painting</option>
+                                        <option>Exterior House Painting</option>
+                                        <option>Cabinet Refinishing</option>
+                                        <option>Color Consultation</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-700 uppercase tracking-wider mb-2">Project Details & Notes</label>
+                                <textarea rows="4" placeholder="Tell us about your painting project scope, timeline, and specific requests..." class="w-full px-4 py-3.5 rounded-xl bg-[#f2f2f2] border border-transparent focus:border-[#0048fe] focus:bg-white focus:outline-none transition-all text-sm font-medium"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full py-4 rounded-xl bg-[#0048fe] text-white font-semibold text-sm hover:bg-[#003ad0] transition-colors shadow-lg shadow-[#0048fe]/30">
+                                Send Message & Request Estimate
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#212121] text-white pt-16 pb-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-12">
+            <div class="lg:col-span-2 space-y-4">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 rounded-lg bg-[#0048fe] flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-[#0048fe]/30">C</div>
+                    <span class="text-xl font-bold tracking-tight font-heading block leading-none" data-field="business_name">Chastain Painting Contractors, Inc.</span>
+                </div>
+                <p class="text-gray-400 text-sm max-w-sm leading-relaxed" data-field="tagline">
+                    Transforming Tampa spaces with flawless finishes. Premium residential and commercial painting contractor dedicated to lasting beauty and customer satisfaction.
+                </p>
+                <div class="flex space-x-4 pt-2 text-lg">
+                    <a href="#" class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center hover:bg-[#0048fe] transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center hover:bg-[#0048fe] transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center hover:bg-[#0048fe] transition-colors"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center hover:bg-[#0048fe] transition-colors"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+
+            <div class="space-y-4">
+                <h4 class="text-sm font-bold tracking-wider uppercase text-gray-300">Quick Links</h4>
+                <ul class="space-y-2.5 text-sm text-gray-400">
+                    <li><a href="#services" class="hover:text-white transition-colors">Services</a></li>
+                    <li><a href="#estimator" class="hover:text-white transition-colors">Cost Calculator</a></li>
+                    <li><a href="#about" class="hover:text-white transition-colors">About Us</a></li>
+                    <li><a href="#portfolio" class="hover:text-white transition-colors">Portfolio</a></li>
+                    <li><a href="#reviews" class="hover:text-white transition-colors">Reviews</a></li>
+                </ul>
+            </div>
+
+            <div class="space-y-4">
+                <h4 class="text-sm font-bold tracking-wider uppercase text-gray-300">Services</h4>
+                <ul class="space-y-2.5 text-sm text-gray-400">
+                    <li><a href="#services" class="hover:text-white transition-colors">Interior Room Painting</a></li>
+                    <li><a href="#services" class="hover:text-white transition-colors">Exterior House Painting</a></li>
+                    <li><a href="#services" class="hover:text-white transition-colors">Cabinet Refinishing</a></li>
+                    <li><a href="#services" class="hover:text-white transition-colors">Color Consultation</a></li>
+                    <li><a href="#prep-guide" class="hover:text-white transition-colors">Surface Prep Guide</a></li>
+                </ul>
+            </div>
+
+            <div class="space-y-4">
+                <h4 class="text-sm font-bold tracking-wider uppercase text-gray-300">Admin & Portal</h4>
+                <ul class="space-y-2.5 text-sm text-gray-400">
+                    <li><a href="admin.html" class="hover:text-white transition-colors font-semibold text-[#0048fe]">Admin Dashboard</a></li>
+                    <li><a href="#contact" class="hover:text-white transition-colors">Support & Contact</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 pt-8 border-t border-gray-800 flex flex-col sm:flex-row justify-between items-center text-xs text-gray-500">
+            <p>&copy; 2027 Chastain Painting Contractors, Inc. All rights reserved.</p>
+            <div class="flex space-x-6 mt-4 sm:mt-0">
+                <a href="#" class="hover:text-gray-400 transition-colors">Privacy Policy</a>
+                <a href="#" class="hover:text-gray-400 transition-colors">Terms of Service</a>
+                <a href="admin.html" class="hover:text-gray-400 transition-colors">Admin</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS Initialization -->
+    <script>
+        AOS.init({
+            once: true,
+            offset: 100,
+            duration: 800
+        });
+    </script>
+
+    <script id="default-config" type="application/json">{"tagline": "Transforming Tampa spaces with flawless finishes.", "hero_headline": "Professional Painting Services for Tampa Homeowners", "hero_subtext": "Experience top-rated craftsmanship and premium materials designed to protect and beautify your property. Book your residential painting service online today with complete peace of mind.", "about_headline": "Why Tampa Clients Choose Chastain Painting Contractors, Inc.", "about_text": "With a steadfast commitment to exceptional quality and customer satisfaction, Chastain Painting Contractors, Inc. has become a trusted name throughout the Tampa area. Our experienced team delivers meticulous attention to detail on every residential and commercial project we undertake. We pride ourselves on transparent communication, reliable timelines, and stunning results that exceed expectations.", "stats": [{"value": "10+", "label": "Years Experience"}, {"value": "500+", "label": "Happy Clients"}, {"value": "4.9\u2605", "label": "Verified Rating"}], "estimator_title": "Tampa Painting Project Cost Calculator", "estimator_base_price": 150, "estimator_unit_label": "Project Scope / Units (1\u201310)", "estimator_addons": [{"label": "Priority Same-Day Service", "price": 75}, {"label": "Extended Warranty / Care Plan", "price": 120}, {"label": "Full Inspection & Report", "price": 60}], "services": [{"title": "Interior Room Painting", "category": "Core", "price": "$149", "description": "Revitalize your indoor living areas with crisp lines and premium paint coatings. Our professional team handles wall preparation, priming, and meticulous cleanup."}, {"title": "Exterior House Painting", "category": "Core", "price": "$299", "description": "Protect your Tampa home from the elements with weather-resistant exterior coatings. We ensure thorough surface prep and long-lasting curb appeal."}, {"title": "Cabinet Refinishing", "category": "Premium", "price": "$499", "description": "Give your kitchen or bathroom a modern makeover without the cost of a full remodel. We spray and cure cabinets for a factory-smooth, durable finish."}, {"title": "Color Consultation", "category": "Consultation", "price": "Free Quote", "description": "Struggling to choose the right palette for your space? Our color experts help you select shades that match your lighting, furniture, and personal style."}], "portfolio": [{"title": "Modern Tampa Residence", "category": "Residential", "image": "https://pixabay.com/get/g757e9e1c7cb08bd414e5e97a42bbecaa191e9a622e919d2f149c81d4f79ed7973bb1520b4f1f00e51b2695403f941feb42fb73a3863a365f14a277bc784612cf_1280.jpg"}, {"title": "Commercial Office Interior", "category": "Commercial", "image": "https://pixabay.com/get/ge115f8d07163b681bf40e8c01b895b8ae53a082b9dee2bd0f56a2bdcfc2cc6fea039b7ec5ade98fc4b61c772abfa80fcbf5e5abc6406593dd40f834513021713_1280.jpg"}, {"title": "Luxury Exterior Makeover", "category": "Featured", "image": "https://pixabay.com/get/g1c576351250d83162862873b7d97ed6a5599ac1054a549775e29eee6d6477af6f37fce50f1895841b2fa37c2920311485487567a0371b93d3aa9b6265f5fec1b_1280.jpg"}, {"title": "Custom Kitchen Cabinets", "category": "Custom", "image": "https://pixabay.com/get/g429fb559066966e2f0d46c3b15af8a29e61e370e1d72dd003e25548eb7937ca70eccb6dd8c10b98b93b92fed1f45faec94cd7807a98aba7af74c2f0088b54173_1280.jpg"}], "blogs": [{"title": "How to Choose the Best Exterior Paint for Florida Weather", "date": "Dec 2026", "read_time": "4 min read", "image": "https://pixabay.com/get/g757e9e1c7cb08bd414e5e97a42bbecaa191e9a622e919d2f149c81d4f79ed7973bb1520b4f1f00e51b2695403f941feb42fb73a3863a365f14a277bc784612cf_1280.jpg", "summary": "Discover which paint formulations stand up best to Tampa's intense sun and humidity.", "body": "Florida's climate can be brutal on exterior paints, causing fading, blistering, and peeling if the wrong products are used. Selecting acrylic latex paints with high UV resistance and mildew inhibitors is essential for long-term protection. Proper surface preparation, including pressure washing and priming, further ensures your investment survives seasonal storms.\n\nHumidity also plays a major role during the application process, affecting drying times and adhesion. Professional painters monitor weather conditions closely to apply coats only when optimal temperatures and moisture levels are met. This attention to detail prevents premature failure and keeps your home looking vibrant year-round.\n\nInvesting in quality paint pays off in the long run by reducing maintenance frequency and enhancing property value. Partnering with experienced local contractors like Chastain Painting ensures your exterior receives the precise care it needs to endure the elements beautifully."}, {"title": "Top Interior Color Trends for Modern Homes in 2027", "date": "Nov 2026", "read_time": "5 min read", "image": "https://pixabay.com/get/ge115f8d07163b681bf40e8c01b895b8ae53a082b9dee2bd0f56a2bdcfc2cc6fea039b7ec5ade98fc4b61c772abfa80fcbf5e5abc6406593dd40f834513021713_1280.jpg", "summary": "Explore the trending interior color palettes transforming modern living spaces this year.", "body": "Interior design trends are shifting toward warm, grounding neutrals and earthy tones that bring a sense of calm indoors. Soft terracotta, sage greens, and creamy off-whites are replacing stark grays as homeowners seek cozy, inviting atmospheres. These versatile shades pair wonderfully with natural wood accents and abundant indoor greenery.\n\nWhen applying trending colors, it is crucial to test samples under your home's unique lighting conditions before committing. Natural light from south-facing windows can make warm tones glow, while north-facing light might cool them down significantly. A professional color consultation helps you navigate these nuances effortlessly.\n\nWhether you want to create a serene bedroom sanctuary or an energetic workspace, updating your interior paint is the most cost-effective transformation. Let Chastain Painting Contractors bring your vision to life with precision and expertise."}, {"title": "Why Professional Cabinet Painting Beats Replacement", "date": "Oct 2026", "read_time": "3 min read", "image": "https://pixabay.com/get/g1c576351250d83162862873b7d97ed6a5599ac1054a549775e29eee6d6477af6f37fce50f1895841b2fa37c2920311485487567a0371b93d3aa9b6265f5fec1b_1280.jpg", "summary": "Save thousands of dollars by professionally refinishing your existing kitchen cabinets.", "body": "Replacing kitchen cabinets is often an expensive, time-consuming disruption that leaves your home in disarray for weeks. In contrast, professional cabinet refinishing achieves a brand-new look at a fraction of the cost. By spraying conversion varnishes or high-grade enamels, experts can deliver a factory-like finish that resists chips, scratches, and daily wear.\n\nThe secret to a flawless cabinet makeover lies in meticulous prep work, including degreasing, sanding, and applying bonding primers. DIY attempts often result in brush strokes and peeling paint because they lack industrial equipment and proper curing techniques. Hiring skilled professionals ensures a durable, stunning outcome that revitalizes your entire kitchen.\n\nReady to upgrade your culinary space without breaking the bank? Contact Chastain Painting Contractors to discuss our specialized cabinet refinishing services today."}], "careers": [{"role": "Lead Painting Contractor Specialist", "type": "Full-Time", "location": "Tampa", "pay": "Competitive", "summary": "Lead residential and commercial painting projects with high craftsmanship standards and team leadership."}, {"role": "Client & Project Coordinator", "type": "Full-Time", "location": "Tampa", "pay": "Competitive", "summary": "Manage client schedules, estimate requests, and job site communications across the Tampa area."}], "testimonials": [{"author": "Sarah M.", "role": "Homeowner", "quote": "Chastain Painting transformed our home's interior with incredible precision and speed. The team was professional, clean, and the results are stunning."}, {"author": "David K.", "role": "Business Owner", "quote": "We hired them for our commercial office exterior, and they completed the job right on schedule without disrupting our business operations. Highly recommended!"}, {"author": "Elena R.", "role": "Property Manager", "quote": "Their attention to detail and honest pricing make them our go-to painting contractor in Tampa. Absolutely top-tier service from start to finish."}], "faqs": [{"q": "Do you provide upfront written estimates?", "a": "Yes, clear transparent pricing before any work begins."}, {"q": "Are you licensed and insured in Tampa?", "a": "Fully licensed, bonded, and insured."}, {"q": "How fast can we get started?", "a": "Most appointments are scheduled within 24–48 hours."}], "business_name": "Chastain Painting Contractors, Inc.", "category": "Painting Contractor", "phone": "(813) 961-8995", "email": "chaspaint@hotmail.com", "address": "10024 Nixon Rd, Tampa, FL, United States", "hero_image": "https://pixabay.com/get/g35d92cfe888a1f606800abb8b952c3b7132c967f738b38acdf001de4d0961742e295f97269016ad094d016395e2d7409d76c1e27ac4acaea93933f7e625e8d8c_1280.jpg", "about_image": "https://pixabay.com/get/g713bd68d405b125b8c4f5187b823ddd40db03f48d81a44c80e421f6a6ac454c539f0caab93f70aa21d0fe6f1a7df6f24dcf8f01582c9d7cdcfb44b5575d2f9ad_1280.jpg", "promo_video": "https://cdn.pixabay.com/video/2021/08/16/85340-590746448_medium.mp4"}</script>
+    
+    <script src="app.js"></script>
+</body>
+</html>
